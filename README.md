@@ -1,11 +1,12 @@
 ![Hi, I’m Yora. Hello, infinity](./night.gif)
 
-<p align="center"><strong>Senior Yes Engineer @ localhost</strong> &nbsp; · &nbsp; <strong>My primary programming language is Chinese.</strong></p>
+<p align="center"><strong>Senior Yes Engineer @ localhost</strong> &nbsp; ✦ &nbsp; <strong>My primary programming language is Chinese.</strong></p>
 <p align="center">The <strong>Y</strong> in <strong>Yoralin</strong> stands for <strong>Yes</strong>.</p>
+<p align="center">⌁ &nbsp; <em>BUILD · PLAY · REPEAT</em> &nbsp; ⌁</p>
 
 <table><tr><td width="50%" valign="top">
 
-### 👾 About Me
+### 👾 About Me　✦
 
 | `whoami` | `Yoralin` |
 |:--|:--|
@@ -15,15 +16,17 @@
 
 </td><td width="50%" valign="top">
 
-### 🧰 Everyday Kit
+### 🧰 Everyday Kit　✦
 
 🤖 **AI**　`Codex`　`Claude Code`  
 📱 **Phone**　`Xiaomi15`  
 🐧 **QQ**　`150911`
 
-### 🎧 On Repeat
+### 🎧 On Repeat　♫
 
-<a href="https://music.163.com/#/song?id=493735175"><img src="./days.gif" width="48%" alt="Strange Days — ODD PALMER"></a> <a href="https://music.163.com/#/song?id=2002437705"><img src="./homesick.gif" width="48%" alt="Homesick (Prod. by Primary) — Benzamin"></a>
+<a href="https://music.163.com/#/song?id=493735175"><img src="./days.gif" width="100%" alt="Strange Days — ODD PALMER"></a>
+
+<a href="https://music.163.com/#/song?id=2002437705"><img src="./homesick.gif" width="100%" alt="Homesick (Prod. by Primary) — Benzamin"></a>
 
 </td></tr></table>
 
