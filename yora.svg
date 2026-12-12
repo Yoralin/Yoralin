@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="Hi, I'm Yora. Turning prompts into bugs.">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#101931"/><stop offset="1" stop-color="#293b63"/></linearGradient></defs><rect width="960" height="280" rx="18" fill="url(#sky)"/>
+<style>@media(prefers-reduced-motion:no-preference){#line{animation:type 7s steps(26,end) infinite;transform-box:fill-box}@keyframes type{0%{clip-path:inset(0 100% 0 0) fill-box}40%,100%{clip-path:inset(0 0 0 0) fill-box}}.beat{animation:pulse 1.2s ease-in-out infinite alternate;transform-origin:center;transform-box:fill-box}@keyframes pulse{to{transform:scaleY(.35)}}}</style>
+<circle cx="759" cy="41" r="1.6" fill="#b6dbff" opacity=".65"/>
+<circle cx="917" cy="103" r="0.8" fill="#b6dbff" opacity=".65"/>
+<circle cx="52" cy="29" r="1" fill="#b6dbff" opacity=".65"/>
+<circle cx="574" cy="174" r="0.8" fill="#b6dbff" opacity=".65"/>
+<circle cx="587" cy="170" r="1.6" fill="#b6dbff" opacity=".65"/>
+<circle cx="838" cy="171" r="0.8" fill="#b6dbff" opacity=".65"/>
+<circle cx="596" cy="215" r="1.6" fill="#b6dbff" opacity=".65"/>
+<circle cx="766" cy="208" r="0.8" fill="#b6dbff" opacity=".65"/>
+<circle cx="818" cy="152" r="1.6" fill="#b6dbff" opacity=".65"/>
+<circle cx="909" cy="110" r="1.6" fill="#b6dbff" opacity=".65"/>
+<circle cx="850" cy="77" r="0.8" fill="#b6dbff" opacity=".65"/>
+<circle cx="521" cy="44" r="1" fill="#b6dbff" opacity=".65"/>
+<circle cx="616" cy="197" r="1.6" fill="#b6dbff" opacity=".65"/>
+<circle cx="774" cy="126" r="1" fill="#b6dbff" opacity=".65"/>
+<circle cx="728" cy="52" r="1" fill="#b6dbff" opacity=".65"/>
+<circle cx="881" cy="109" r="0.8" fill="#b6dbff" opacity=".65"/>
+<circle cx="772" cy="154" r="1" fill="#b6dbff" opacity=".65"/>
+<circle cx="506" cy="223" r="1.6" fill="#b6dbff" opacity=".65"/>
+<circle cx="674" cy="135" r="1" fill="#b6dbff" opacity=".65"/>
+<circle cx="701" cy="190" r="0.8" fill="#b6dbff" opacity=".65"/>
+<circle cx="558" cy="142" r="1" fill="#b6dbff" opacity=".65"/>
+<circle cx="698" cy="223" r="0.8" fill="#b6dbff" opacity=".65"/>
+<circle cx="594" cy="136" r="1" fill="#b6dbff" opacity=".65"/>
+<circle cx="865" cy="105" r="0.8" fill="#b6dbff" opacity=".65"/>
+<circle cx="776" cy="113" r="0.8" fill="#b6dbff" opacity=".65"/>
+<circle cx="692" cy="65" r="1" fill="#b6dbff" opacity=".65"/>
+<circle cx="599" cy="195" r="1.6" fill="#b6dbff" opacity=".65"/>
+<circle cx="822" cy="89" r="0.8" fill="#b6dbff" opacity=".65"/>
+<circle cx="805" cy="157" r="0.8" fill="#b6dbff" opacity=".65"/>
+<circle cx="619" cy="43" r="1.6" fill="#b6dbff" opacity=".65"/>
+<circle cx="827" cy="154" r="0.8" fill="#b6dbff" opacity=".65"/>
+<circle cx="815" cy="139" r="0.8" fill="#b6dbff" opacity=".65"/>
+<circle cx="794" cy="73" r="1" fill="#b6dbff" opacity=".65"/>
+<circle cx="659" cy="52" r="1.6" fill="#b6dbff" opacity=".65"/>
+<circle cx="786" cy="111" r="1" fill="#b6dbff" opacity=".65"/>
+<circle cx="215" cy="25" r="0.8" fill="#b6dbff" opacity=".65"/>
+<circle cx="150" cy="29" r="0.8" fill="#b6dbff" opacity=".65"/>
+<circle cx="886" cy="39" r="0.8" fill="#b6dbff" opacity=".65"/>
+<circle cx="761" cy="48" r="1" fill="#b6dbff" opacity=".65"/>
+<circle cx="661" cy="215" r="1" fill="#b6dbff" opacity=".65"/>
+<circle cx="837" cy="138" r="1" fill="#b6dbff" opacity=".65"/>
+<circle cx="576" cy="190" r="1" fill="#b6dbff" opacity=".65"/>
+<circle cx="880" cy="167" r="0.8" fill="#b6dbff" opacity=".65"/>
+<circle cx="841" cy="216" r="1" fill="#b6dbff" opacity=".65"/>
+<path d="M858 33a30 30 0 1 0 34 39A34 34 0 0 1 858 33" fill="#ffe5ac"/>
+<path d="M0 228H960V262Q960 280 942 280H18Q0 280 0 262Z" fill="#111d35"/><path stroke="#567899" stroke-width="2" d="M0 228H960"/>
+<g font-family="Consolas, monospace" fill="#85e6da"><text x="58" y="74" font-size="17" letter-spacing="3">@YORALIN</text><text x="54" y="151" font-size="64" font-weight="bold" fill="#f2f4ff">Hi, I'm Yora<tspan fill="#85e6da">.</tspan></text><text x="60" y="197" fill="#b6cae7" font-size="22" id="line">Turning prompts into bugs.</text></g>
+<g transform="translate(602 174)"><path d="M0 0H46L40 53H6Z" fill="#95dcff" fill-opacity=".23" stroke="#c3eafa" stroke-width="3"/><path d="M5 19Q13 15 23 19T41 19L38 50H8Z" fill="#57bfe5"/><path stroke="white" stroke-width="3" d="M11 9l2 22"/></g>
+<path fill="#fff2d9" d="M694 102h9v9h-9ZM703 102h9v9h-9ZM793 102h9v9h-9ZM802 102h9v9h-9ZM694 111h9v9h-9ZM712 111h9v9h-9ZM784 111h9v9h-9ZM802 111h9v9h-9ZM694 120h9v9h-9ZM721 120h9v9h-9ZM730 120h9v9h-9ZM739 120h9v9h-9ZM748 120h9v9h-9ZM757 120h9v9h-9ZM766 120h9v9h-9ZM775 120h9v9h-9ZM802 120h9v9h-9ZM694 129h9v9h-9ZM703 129h9v9h-9ZM712 129h9v9h-9ZM721 129h9v9h-9ZM730 129h9v9h-9ZM739 129h9v9h-9ZM748 129h9v9h-9ZM757 129h9v9h-9ZM766 129h9v9h-9ZM775 129h9v9h-9ZM784 129h9v9h-9ZM793 129h9v9h-9ZM802 129h9v9h-9ZM694 138h9v9h-9ZM703 138h9v9h-9ZM712 138h9v9h-9ZM721 138h9v9h-9ZM730 138h9v9h-9ZM739 138h9v9h-9ZM748 138h9v9h-9ZM757 138h9v9h-9ZM766 138h9v9h-9ZM775 138h9v9h-9ZM784 138h9v9h-9ZM793 138h9v9h-9ZM802 138h9v9h-9ZM694 147h9v9h-9ZM703 147h9v9h-9ZM721 147h9v9h-9ZM730 147h9v9h-9ZM739 147h9v9h-9ZM748 147h9v9h-9ZM757 147h9v9h-9ZM766 147h9v9h-9ZM775 147h9v9h-9ZM793 147h9v9h-9ZM802 147h9v9h-9ZM694 156h9v9h-9ZM703 156h9v9h-9ZM721 156h9v9h-9ZM730 156h9v9h-9ZM739 156h9v9h-9ZM757 156h9v9h-9ZM766 156h9v9h-9ZM775 156h9v9h-9ZM793 156h9v9h-9ZM802 156h9v9h-9ZM694 165h9v9h-9ZM721 165h9v9h-9ZM730 165h9v9h-9ZM748 165h9v9h-9ZM766 165h9v9h-9ZM775 165h9v9h-9ZM802 165h9v9h-9ZM703 174h9v9h-9ZM712 174h9v9h-9ZM721 174h9v9h-9ZM730 174h9v9h-9ZM739 174h9v9h-9ZM748 174h9v9h-9ZM757 174h9v9h-9ZM766 174h9v9h-9ZM775 174h9v9h-9ZM784 174h9v9h-9ZM793 174h9v9h-9ZM712 183h9v9h-9ZM721 183h9v9h-9ZM730 183h9v9h-9ZM739 183h9v9h-9ZM748 183h9v9h-9ZM757 183h9v9h-9ZM766 183h9v9h-9ZM775 183h9v9h-9ZM784 183h9v9h-9ZM820 183h9v9h-9ZM829 183h9v9h-9ZM712 192h9v9h-9ZM721 192h9v9h-9ZM730 192h9v9h-9ZM739 192h9v9h-9ZM748 192h9v9h-9ZM757 192h9v9h-9ZM766 192h9v9h-9ZM775 192h9v9h-9ZM784 192h9v9h-9ZM820 192h9v9h-9ZM829 192h9v9h-9ZM712 201h9v9h-9ZM721 201h9v9h-9ZM730 201h9v9h-9ZM739 201h9v9h-9ZM748 201h9v9h-9ZM757 201h9v9h-9ZM766 201h9v9h-9ZM775 201h9v9h-9ZM784 201h9v9h-9ZM811 201h9v9h-9ZM820 201h9v9h-9ZM829 201h9v9h-9ZM712 210h9v9h-9ZM721 210h9v9h-9ZM730 210h9v9h-9ZM739 210h9v9h-9ZM748 210h9v9h-9ZM757 210h9v9h-9ZM766 210h9v9h-9ZM775 210h9v9h-9ZM784 210h9v9h-9ZM793 210h9v9h-9ZM802 210h9v9h-9ZM811 210h9v9h-9ZM820 210h9v9h-9ZM712 219h9v9h-9ZM721 219h9v9h-9ZM730 219h9v9h-9ZM739 219h9v9h-9ZM757 219h9v9h-9ZM766 219h9v9h-9ZM775 219h9v9h-9ZM784 219h9v9h-9Z"/>
+<path fill="#17213a" d="M712 147h9v9h-9ZM784 147h9v9h-9ZM712 156h9v9h-9ZM784 156h9v9h-9ZM739 165h9v9h-9ZM757 165h9v9h-9Z"/>
+<path fill="#f89c9f" d="M703 111h9v9h-9ZM793 111h9v9h-9ZM703 120h9v9h-9ZM712 120h9v9h-9ZM784 120h9v9h-9ZM793 120h9v9h-9ZM748 156h9v9h-9ZM703 165h9v9h-9ZM712 165h9v9h-9ZM784 165h9v9h-9ZM793 165h9v9h-9Z"/>
+<path transform="translate(577 87)" fill="#9ce9ea" d="M0 -9L2 -2L8 0L2 2L0 9L-2 2L-8 0L-2 -2Z"/>
+<path transform="translate(665 51)" fill="#9ce9ea" d="M0 -9L2 -2L8 0L2 2L0 9L-2 2L-8 0L-2 -2Z"/>
+<path transform="translate(900 159)" fill="#9ce9ea" d="M0 -9L2 -2L8 0L2 2L0 9L-2 2L-8 0L-2 -2Z"/>
+<path transform="translate(495 175)" fill="#9ce9ea" d="M0 -9L2 -2L8 0L2 2L0 9L-2 2L-8 0L-2 -2Z"/>
+<path d="M686 149V119H696V99H715V89H734V84H770V89H790V99H809V119H819V149" fill="none" stroke="#111d35" stroke-width="13"/><path d="M686 149V119H696V99H715V89H734V84H770V89H790V99H809V119H819V149" fill="none" stroke="#85e6da" stroke-width="6"/>
+<g fill="#7bdacf" stroke="#121e36" stroke-width="5"><rect x="676" y="137" width="24" height="41" rx="7"/><rect x="806" y="137" width="24" height="41" rx="7"/></g>
+<path fill="#ffc4af" d="M623 86l25 -6v28h-10v-8h6V88l-17 4v21h-11v-8h7zM859 132v-21l14 5v5l-10 -4v19h-11v-7z"/>
+<g font-family="Consolas, monospace" font-size="16"><circle cx="64" cy="254" r="5" fill="#76e4b3"/><text x="81" y="259" fill="#c0cede">Waiting for AI to finish...</text></g>
+<rect class="beat" x="776" y="251" width="5" height="6" rx="2" fill="#85e6da" style="animation-delay:-0s"/>
+<rect class="beat" x="786" y="247" width="5" height="14" rx="2" fill="#85e6da" style="animation-delay:-0.37s"/>
+<rect class="beat" x="796" y="243" width="5" height="22" rx="2" fill="#85e6da" style="animation-delay:-0.74s"/>
+<rect class="beat" x="806" y="248" width="5" height="12" rx="2" fill="#85e6da" style="animation-delay:-1.1099999999999999s"/>
+<rect class="beat" x="816" y="250" width="5" height="8" rx="2" fill="#85e6da" style="animation-delay:-1.48s"/>
+<rect class="beat" x="826" y="245" width="5" height="18" rx="2" fill="#85e6da" style="animation-delay:-1.85s"/>
+<rect class="beat" x="836" y="241" width="5" height="26" rx="2" fill="#85e6da" style="animation-delay:-2.2199999999999998s"/>
+<rect class="beat" x="846" y="247" width="5" height="14" rx="2" fill="#85e6da" style="animation-delay:-2.59s"/>
+<rect class="beat" x="856" y="250" width="5" height="8" rx="2" fill="#85e6da" style="animation-delay:-2.96s"/>
+<rect class="beat" x="866" y="247" width="5" height="14" rx="2" fill="#85e6da" style="animation-delay:-3.33s"/>
+<rect class="beat" x="876" y="244" width="5" height="20" rx="2" fill="#85e6da" style="animation-delay:-3.7s"/>
+<rect class="beat" x="886" y="250" width="5" height="8" rx="2" fill="#85e6da" style="animation-delay:-4.07s"/>
+<rect class="beat" x="896" y="251.5" width="5" height="5" rx="2" fill="#85e6da" style="animation-delay:-4.4399999999999995s"/>
+</svg>
