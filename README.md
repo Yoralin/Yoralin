@@ -5,9 +5,7 @@
 
 ### About Me
 
-**My most used language is Chinese**
-
-听音乐，玩游戏。你呢，最近在循环哪首歌？
+**Chinese is my go-to programming language.**
 
 | `whoami` | `Yoralin` |
 | :--- | :--- |
@@ -17,7 +15,7 @@
 
 ### Everyday Kit
 
-**AI**　`Codex`　`Claude Code`　 ·　 **Phone**　`小米 15`　 ·　 **QQ**　`150911`
+**AI**　`Codex`　`Claude Code`　 ·　 **Phone**　`Xiaomi15`　 ·　 **QQ**　`150911`
 
 ### Contributions
 
