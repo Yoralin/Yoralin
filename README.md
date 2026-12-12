@@ -53,9 +53,10 @@ localhost:~$ fix --all
 
 <p align="center"><a href="https://store.steampowered.com/app/1091500/"><img width="19%" src="https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/library_600x900.jpg" alt="Cyberpunk 2077"></a> <a href="https://store.steampowered.com/app/105600/"><img width="19%" src="https://cdn.cloudflare.steamstatic.com/steam/apps/105600/library_600x900.jpg" alt="Terraria"></a> <a href="https://store.steampowered.com/app/367520/"><img width="19%" src="https://cdn.cloudflare.steamstatic.com/steam/apps/367520/library_600x900.jpg" alt="Hollow Knight"></a> <a href="https://store.steampowered.com/app/1030300/"><img width="19%" src="https://cdn.cloudflare.steamstatic.com/steam/apps/1030300/library_600x900.jpg" alt="Hollow Knight: Silksong"></a> <a href="https://store.steampowered.com/app/1174180/"><img width="19%" src="https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/library_600x900.jpg" alt="Red Dead Redemption 2"></a></p>
 
-### 🐍 Contributions　✦　One commit at a time
+### 🐍 Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yoralin/Yoralin/output/github-snake-dark.svg">
   <img width="100%" alt="Yoralin 的 GitHub 贡献图" src="https://raw.githubusercontent.com/Yoralin/Yoralin/output/github-snake.svg">
 </picture>
+
