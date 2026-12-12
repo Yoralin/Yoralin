@@ -14,6 +14,25 @@
 | Location | `127.0.0.1` |
 | Status | 🟢 Waiting for AI to finish... |
 
+<br>
+
+<img src="./desk.gif" width="100%" alt="Yora’s rainy night desk">
+
+<a href="https://github.com/Yoralin?tab=repositories"><img src="./Repos.png" width="32%" alt="Repos"></a><a href="https://github.com/Yoralin?tab=stars"><img src="./Stars.png" width="32%" alt="Stars"></a><a href="https://github.com/Yoralin/Yoralin/commits/main/"><img src="./Commits.png" width="32%" alt="Commits"></a>
+
+
+<details>
+<summary>🪲 &nbsp; A bug escaped…</summary>
+
+```text
+localhost:~$ fix --all
+1 fixed. 2 created.
+```
+
+**Turning prompts into bugs.**
+
+</details>
+
 </td><td width="50%" valign="top">
 
 ### 🧰 Everyday Kit　✦
