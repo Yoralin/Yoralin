@@ -70,7 +70,9 @@ localhost:~$ fix --all
 
 ### 🕹️ Signal Hunt　✦　A tiny README game
 
-**Three locks. Pick an answer to reveal it, and keep your own score. No scripts or external game page—just click to play.**
+**Follow the signal through three locks. Open one answer at a time, keep your own shard count, and see if you can recover the transmission.**
+
+<p align="center"><img src="./after-hours/signal-route.png" width="100%" alt="Pixel-art route: Radio → Frequency → Compass → Signal"></p>
 
 <details>
 <summary>🔐 Lock 1　·　The radio sends <code>-.--</code>. Which letter opens the gate?</summary>
