@@ -62,11 +62,86 @@ localhost:~$ fix --all
 
 ### 🌙 After Hours　✦　A few side quests
 
-<p align="center"><a href="https://radio.garden/"><img src="./after-hours/01.gif" width="49%" alt="Radio Garden — Tune the globe"></a> <a href="https://slowroads.io/"><img src="./after-hours/07.gif" width="49%" alt="Slow Roads — Take a night drive"></a></p>
+<p align="center"><a href="https://radio.garden/"><img src="./after-hours/01.gif" width="49%" alt="Radio Garden — Tune the globe"></a> <a href="https://slowroads.io/"><img src="./after-hours/02.gif" width="49%" alt="Slow Roads — Take a night drive"></a></p>
 
-<p align="center"><a href="https://lichess.org/training"><img src="./after-hours/08.gif" width="49%" alt="Lichess — Find the best move"></a> <a href="https://sandspiel.club/"><img src="./after-hours/14.gif" width="49%" alt="Sandspiel — Play with sand"></a></p>
+<p align="center"><a href="https://lichess.org/training"><img src="./after-hours/03.gif" width="49%" alt="Lichess — Find the best move"></a> <a href="https://sandspiel.club/"><img src="./after-hours/04.gif" width="49%" alt="Sandspiel — Play with sand"></a></p>
 
-<p align="center"><a href="https://apod.nasa.gov/apod/astropix.html"><img src="./after-hours/18.gif" width="49%" alt="NASA APOD — See today’s sky"></a> <a href="https://earth.nullschool.net/"><img src="./after-hours/19.gif" width="49%" alt="Earth — Follow the wind"></a></p>
+<p align="center"><a href="https://apod.nasa.gov/apod/astropix.html"><img src="./after-hours/05.gif" width="49%" alt="NASA APOD — See today’s sky"></a> <a href="https://earth.nullschool.net/"><img src="./after-hours/06.gif" width="49%" alt="Earth — Follow the wind"></a></p>
+
+### 🕹️ Signal Hunt　✦　A tiny README game
+
+**Three locks. Pick an answer to reveal it, and keep your own score. No scripts or external game page—just click to play.**
+
+<details>
+<summary>🔐 Lock 1　·　The radio sends <code>-.--</code>. Which letter opens the gate?</summary>
+
+<details>
+<summary>A　·　X</summary>
+
+No signal. Try another frequency.
+
+</details>
+<details>
+<summary>B　·　Y</summary>
+
+✅ Correct! That is **1 shard**. `-.--` is Morse for Y.
+
+</details>
+<details>
+<summary>C　·　Z</summary>
+
+Static. Try another frequency.
+
+</details>
+</details>
+
+<details>
+<summary>🔐 Lock 2　·　Double A4 at 440 Hz. What note do you get?</summary>
+
+<details>
+<summary>A　·　A5 at 880 Hz</summary>
+
+✅ Correct! Add **1 shard**: doubling frequency raises the pitch by one octave.
+
+</details>
+<details>
+<summary>B　·　A4 at 880 Hz</summary>
+
+Close, but the note name changes with the octave. Try another.
+
+</details>
+<details>
+<summary>C　·　A3 at 220 Hz</summary>
+
+That is half the frequency. Try another.
+
+</details>
+</details>
+
+<details>
+<summary>🔐 Lock 3　·　On a map, face north and turn right. Which way are you facing?</summary>
+
+<details>
+<summary>A　·　West</summary>
+
+Not this time. Try another direction.
+
+</details>
+<details>
+<summary>B　·　East</summary>
+
+✅ Correct! Add **1 shard**. The signal is found.
+
+</details>
+<details>
+<summary>C　·　South</summary>
+
+That is a half-turn. Try another direction.
+
+</details>
+</details>
+
+**Score:** 0–2 shards: the signal got away this time.　·　3 shards: **Signal recovered!** 📡
 
 ### 🗝️ Secret Room　✦　Three locks
 
