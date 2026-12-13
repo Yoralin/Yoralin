@@ -143,31 +143,10 @@ That is a half-turn. Try another direction.
 
 **Score:** 0–2 shards: the signal got away this time.　·　3 shards: **Signal recovered!** 📡
 
-### 🗝️ Secret Room　✦　Three locks
+### 📡 Signal log　✦　Live profile telemetry
 
 <details>
-<summary>📻　01　·　Decode the radio signal　<code>-.-- / . / ...</code></summary>
-
-**YES**　·　Morse code for the Y in Yoralin.
-
-</details>
-
-<details>
-<summary>🎹　02　·　Double the frequency of A4 (440 Hz). Which note plays?</summary>
-
-**A5**　·　880 Hz, exactly one octave higher.
-
-</details>
-
-<details>
-<summary>🐈　03　·　A cat climbs 3 steps each day and slips 2 each night. When does it reach step 10?</summary>
-
-**Day 8.** After seven nights the cat is on step 7. One last climb and it can nap at the top.
-
-</details>
-
-<details>
-<summary>📡　Signal log　·　GitHub stats, streak and commit hours</summary>
+<summary>Open the console　·　GitHub stats, streak and commit hours</summary>
 
 <p align="center">
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Yoralin&amp;show_icons=true&amp;theme=tokyonight" alt="GitHub stats">
